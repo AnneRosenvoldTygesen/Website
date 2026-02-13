@@ -1,0 +1,98 @@
+/********* generel desktop ******/
+@media (min-width: 768px) {
+  .container {
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+
+  /***** menu *****/
+
+  /********* forside ******/
+
+  /******** øverste del ****/
+  .grid_2-1 {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+  }
+  /****** nederste del ******/
+  .grid_1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+  .order {
+    order: -1;
+  }
+
+  /********* min_computer ******/
+
+  /********* operativsystemer ******/
+  .grid_5-3 {
+    display: grid;
+    grid-template-columns: 5fr 3fr;
+    gap: 20px;
+  }
+
+  .grid_2-3 {
+    display: grid;
+    grid-template-columns: 2fr 3fr;
+    gap: 20px;
+  }
+
+  .grid_3-2 {
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    gap: 20px;
+  }
+  /********* komponenter ******/
+  .grid_1-1-1 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+
+  .flex_col {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .flex_col :last-child {
+    margin-top: auto;
+  }
+  /********* galleri ******/
+  .galp {
+    max-width: 65ch;
+  }
+  .grid_1-1-1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 10px;
+    margin-top: 20px;
+  }
+
+  .imggal1 {
+    grid-row: 1 / span 2;
+    grid-column: 1 / span 2;
+  }
+
+  .imggal4 {
+    grid-row: 2 / span 1;
+    grid-column: 3 / span 2;
+  }
+
+  .imggal5 {
+    grid-row: 3 / span 1;
+    grid-column: 1 / span 1;
+  }
+
+  .imggal6 {
+    grid-row: 3 / span 1;
+    grid-column: 2 / span 3;
+  }
+
+  img {
+    align-self: stretch;
+    object-fit: cover;
+  }
+}
